@@ -1,0 +1,12 @@
+[project]
+name = "distributed-training"
+version = "0.1.0"
+description = "A distributed training framework from first principles: the collectives measured, then the parallelisms composed."
+requires-python = ">=3.11"
+dependencies = ["torch"]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
